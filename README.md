@@ -66,7 +66,7 @@ Your resume data is **not stored or reused**.
 
 ## 🚀 Try the ATS Resume Roast
 
-🔗 https://tools.geeksprep.com/ats-resume-roast
+🔗 https://geeksprep.com/resume-roast
 
 ---
 
