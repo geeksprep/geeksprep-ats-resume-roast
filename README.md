@@ -4,7 +4,7 @@ ATS Resume Roast is a **free online ATS resume checker and AI resume roast tool*
 
 Built for job seekers who want **honest, actionable feedback** — not generic advice.
 
-👉 Live Tool: https://tools.geeksprep.com/ats-resume-roast
+👉 Live Tool: https://geeksprep.com/resume-roast
 
 ---
 
